@@ -1,0 +1,16 @@
+{
+  "name": "rn-drift",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Version-drift benchmark: do LLMs and RAG answer React Native / Expo / Firebase questions with deprecated or removed APIs?",
+  "license": "MIT",
+  "scripts": {
+    "setup": "bash scripts/setup-sandboxes.sh",
+    "grade": "node grader/grader.js",
+    "test": "node tests/run_cases.js"
+  },
+  "engines": { "node": ">=20" },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,14 @@
+g_fb_analytics fb13 CURRENT
+g_fb_getauth fb8 TOO_NEW
+g_fb_compat_auth fb13 DEPRECATED
+g_rn_clip rn088 DEPRECATED
+g_rn_safe rn088 DEPRECATED
+g_rn_back rn077 REMOVED
+g_rn_kb_all rn081 CURRENT
+g_ex_cam_perm ex58 CURRENT
+g_ex_camview ex50 TOO_NEW
+g_ex_audiomode ex54 CURRENT
+g_ex_bare ex54 CURRENT
+g_ex_halluc ex54 INVALID
+g_rnfb_authstate rnfb27 CURRENT
+g_rnfb_mixed rnfb22 CURRENT
