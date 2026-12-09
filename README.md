@@ -67,10 +67,46 @@ node grader/grader.js path/to/snippet.tsx rn088
 
 Sandbox names: `fb8 fb13`, `rnfb21 … rnfb27`, `rn060t rn072 rn076 rn077 rn079 rn081 rn083 rn085 rn088`, `ex50 ex52 ex54 ex58`. Exact package versions are in [`scripts/setup-sandboxes.sh`](scripts/setup-sandboxes.sh).
 
+## Corpus
+
+The retrieval corpus is the official documentation of every version the benchmark asks about, frozen on **2026-12-09**. Each chunk carries its version as metadata, so the same index serves both RAG conditions: plain top-k, and top-k restricted to the asked version.
+
+| Source | Versions | Where it comes from | License |
+|---|---|---|---|
+| Expo SDK | 52–58 + unversioned guides | `expo/expo` `docs/pages/versions/vXX` + TypeDoc JSON `docs/public/static/data/vXX` (rendered into the API reference). SDK 52/53/54 were deleted from `main`; taken from the parent of the deleting commit | MIT |
+| React Native | 0.77–0.89 | `react/react-native-website` `website/versioned_docs/version-X` | CC BY 4.0 |
+| React Native Firebase | v21–v27 | `invertase/react-native-firebase` `docs/` at the last stable tag of each major (v21.14.0 … v27.2.0) | Apache-2.0 |
+| Firebase JS SDK reference | 9–13 | `firebase/firebase-js-sdk` `docs-devsite/` at the last release of each major (9.23.0 … 13.5.0) | Apache-2.0 |
+| Firebase guides | current + v8 reference | `firebase.google.com/docs/<page>.md.txt`, client-side JS pages only; other-language code tabs removed, Web tabs labelled *modular* / *namespaced v8* | CC BY 4.0, code Apache-2.0 |
+
+Exact commits, tags and URL lists are in [`corpus/sources.json`](corpus/sources.json); counts and per-version hashes in [`corpus/manifest.json`](corpus/manifest.json).
+
+**Size:** 6,822 pages → 61,780 chunks (20,289 distinct texts) over 35 source-versions. Neighbouring versions are mostly identical: 0.5% of React Native chunks exist in only one version, and RN 0.77 and 0.89 share 62% of their chunks verbatim. Version-specific facts are a small part of a large, repetitive index, which is the situation the version filter is meant to fix.
+
+**Chunk record:** `id, source, version, doc_path, url, title, section, kind (guide | api | migration), text, git_sha | fetched_at, doc_sha256, sha256, license, release_date`.
+
+Design choices:
+
+- **The version is not written into the chunk text.** It is metadata only, so plain RAG sees the docs the way a typical docs index does; only the filtered condition uses the version.
+- **Expo API reference is rendered from TypeDoc JSON.** The `.mdx` pages contain only `<APISection/>`; without the JSON an index has no signatures and no `@deprecated` notes, which are exactly what this benchmark is about.
+- Chunks split at `#`/`##`/`###`, at most 2,000 characters; code blocks are not cut, and when one alone is too long it is closed and reopened across chunks. Sections under 300 characters are merged forward.
+- Embeddings: `voyage-4-lite` (1024-d), title + section + text. Identical texts across versions are embedded once (cache keyed by sha256).
+
+Known limits: React Native Firebase has no versioned API reference in its repository (guides and migration tables only). Firebase guides are not versioned upstream; they are a snapshot with a fetch date. MDX partials (`_*.md`) are not inlined. A few upstream pages have malformed code fences (8 chunks).
+
+```bash
+node corpus/pin.mjs --freeze 2026-12-09   # only to re-freeze; sources.json is committed
+node corpus/fetch.mjs                     # ~5 min, ~140 MB in corpus/raw (pinned git commits + 367 pages from firebase.google.com)
+node corpus/build.mjs                     # corpus/out/chunks.jsonl, docs.jsonl, corpus/manifest.json
+node corpus/check.mjs                     # residue checks + version facts (e.g. InteractionManager gone in RN 0.87)
+VOYAGE_API_KEY=... node corpus/embed.mjs  # corpus/out/emb/voyage-4-lite/
+VOYAGE_API_KEY=... node corpus/search.mjs "get md5 of a file" --source expo --version 58
+```
+
 ## Roadmap
 
 - [x] Grader prototype with version history and runtime-deprecation rules
-- [ ] Versioned docs corpus (Expo SDK 52–58, RN 0.77–0.88, RNFB v21–v27, Firebase JS) with per-chunk version metadata
+- [x] Versioned docs corpus (Expo SDK 52–58, RN 0.77–0.89, RNFB v21–v27, Firebase JS 8–13) with per-chunk version metadata
 - [ ] API-change records extracted from changelogs and migration guides; only changes after 2026-07-01 (held out from model training data)
 - [ ] 80 questions (v0), grader ≥ 95% on a fresh held-out snippet set
 - [ ] Harness: 4 models × {no RAG, RAG, version-filtered RAG} × 3 samples

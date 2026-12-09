@@ -7,7 +7,10 @@
   "scripts": {
     "setup": "bash scripts/setup-sandboxes.sh",
     "grade": "node grader/grader.js",
-    "test": "node tests/run_cases.js"
+    "test": "node tests/run_cases.js",
+    "corpus:fetch": "node corpus/fetch.mjs",
+    "corpus:build": "node corpus/build.mjs && node corpus/check.mjs",
+    "corpus:embed": "node corpus/embed.mjs"
   },
   "engines": { "node": ">=20" },
   "devDependencies": {

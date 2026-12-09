@@ -1,0 +1,345 @@
+{
+  "freeze_date": "2026-12-09",
+  "built_at": "2026-12-09T21:50:16.696Z",
+  "chunking": {
+    "max_chars": 2000,
+    "min_chars": 50,
+    "merge_below": 300,
+    "split_at": "## and ###, code fences kept whole"
+  },
+  "sources": {
+    "expo": {
+      "license": "MIT",
+      "repo": "https://github.com/expo/expo",
+      "versions": {
+        "52": {
+          "git_sha": "40fc420772069389dcde7071899cbf679f2586b9",
+          "release_date": "2024-11-10",
+          "docs": 108,
+          "chunks": 1591,
+          "chars": 1230448,
+          "chunks_sha256": "a51cc320ff20b68f829310e248e0cd677e0dd0250105529bc85e243d1c72cd0b"
+        },
+        "53": {
+          "git_sha": "2c1eef014daa0d57b3e0d6eb45a68c60b60b0256",
+          "release_date": "2025-04-28",
+          "docs": 107,
+          "chunks": 1665,
+          "chars": 1294144,
+          "chunks_sha256": "e234ab7ea8b206438799793d3a8995ddd2540a8098d7b06d205cbf141e51cff6"
+        },
+        "54": {
+          "git_sha": "41a650fb80aa95822e832642a2756d4ded1361b5",
+          "release_date": "2025-09-10",
+          "docs": 115,
+          "chunks": 1859,
+          "chars": 1458195,
+          "chunks_sha256": "df26dee8cb610e4a53434034fa3544a9fe2141cc423032048816f24d9f7ff081"
+        },
+        "55": {
+          "git_sha": "7deed81f9a05875e33dfbac0e9659ff7a9279b61",
+          "release_date": "2026-02-25",
+          "docs": 204,
+          "chunks": 2776,
+          "chars": 2172941,
+          "chunks_sha256": "8f5f205f9f49b4dbbceeadad43b488a592cf17f0ab7c56ee402ca041f1829e88"
+        },
+        "56": {
+          "git_sha": "7deed81f9a05875e33dfbac0e9659ff7a9279b61",
+          "release_date": "2026-05-20",
+          "docs": 243,
+          "chunks": 3326,
+          "chars": 2623727,
+          "chunks_sha256": "e076f062bd49d1f8359d832a626a8585757e335377fef3a7439a3fd9a20f581b"
+        },
+        "57": {
+          "git_sha": "7deed81f9a05875e33dfbac0e9659ff7a9279b61",
+          "release_date": "2026-06-30",
+          "docs": 246,
+          "chunks": 3443,
+          "chars": 2790734,
+          "chunks_sha256": "2f8335f4c7dfd9560a139002c48228d02b8341301b6d41f3db205db654b337fd"
+        },
+        "58": {
+          "git_sha": "7deed81f9a05875e33dfbac0e9659ff7a9279b61",
+          "release_date": "2026-09-29",
+          "docs": 258,
+          "chunks": 3892,
+          "chars": 3206908,
+          "chunks_sha256": "06a4e807824697e839b27467f6a14de46df8f737f76c2040e8dd76a5b5760ae7"
+        },
+        "current": {
+          "git_sha": "7deed81f9a05875e33dfbac0e9659ff7a9279b61",
+          "release_date": null,
+          "docs": 265,
+          "chunks": 2460,
+          "chars": 2195283,
+          "chunks_sha256": "ef512a9306b666a43b257735fb1818decc4ad311b17c935142153446b1e2bae9"
+        }
+      }
+    },
+    "rn": {
+      "license": "CC-BY-4.0",
+      "repo": "https://github.com/react/react-native-website",
+      "versions": {
+        "0.77": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2025-01-21",
+          "docs": 167,
+          "chunks": 1619,
+          "chars": 1360621,
+          "chunks_sha256": "e0ef26d9e9cf3902c6c5f489cd9f50ba4e20bbb6414a19ced39154ab0c340f6e"
+        },
+        "0.78": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2025-02-19",
+          "docs": 167,
+          "chunks": 1623,
+          "chars": 1364261,
+          "chunks_sha256": "4fda8d6466864504a6ab2f965e48f0123d315a990da3f871c68040adacd8b346"
+        },
+        "0.79": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2025-04-08",
+          "docs": 174,
+          "chunks": 1658,
+          "chars": 1404061,
+          "chunks_sha256": "d8c30d2da0ba0b95dee6b9254133a490d2648ac8850682631cb409c541c58e8a"
+        },
+        "0.80": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2025-06-12",
+          "docs": 176,
+          "chunks": 1668,
+          "chars": 1409691,
+          "chunks_sha256": "1555fc1a942f5b926c7ada40c89b3c5d41f1760f3bf1e33ef266b7104e4c03c5"
+        },
+        "0.81": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2025-08-12",
+          "docs": 176,
+          "chunks": 1668,
+          "chars": 1410286,
+          "chunks_sha256": "f3bda9dfd3520602b56d5ae505771734b1e159d86a041ea3e89bccdf9c64cdcc"
+        },
+        "0.82": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2025-10-08",
+          "docs": 225,
+          "chunks": 1713,
+          "chars": 1419412,
+          "chunks_sha256": "0910dc6f36d8a0e34e390259e7f9ba7d1140012b61d05fcdea99907697ea6eb6"
+        },
+        "0.83": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2025-12-10",
+          "docs": 228,
+          "chunks": 1731,
+          "chars": 1429675,
+          "chunks_sha256": "f5e655bbf348dd296674675f8301923902c97eaead45f86317c19b8079975874"
+        },
+        "0.84": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2026-02-11",
+          "docs": 228,
+          "chunks": 1734,
+          "chars": 1431744,
+          "chunks_sha256": "0d48cc6ad1541dcc9e631fc6ba7e050525e4ef87c743b55ccc17bea074123422"
+        },
+        "0.85": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2026-04-07",
+          "docs": 228,
+          "chunks": 1735,
+          "chars": 1430897,
+          "chunks_sha256": "89064364d342ee22be727a54149da8e6f36411ee7d99a0e52cb73bc6cc84c9b9"
+        },
+        "0.86": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2026-06-09",
+          "docs": 226,
+          "chunks": 1724,
+          "chars": 1422668,
+          "chunks_sha256": "b12a55b01f428c61c9e6d85fe2c48577c6abaf97013f5f879d5dd890c5d64019"
+        },
+        "0.87": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2026-08-11",
+          "docs": 225,
+          "chunks": 1722,
+          "chars": 1419405,
+          "chunks_sha256": "0ecc0167f196a0de82398741c237ef58646742dad3c73b2d17742419cc4de8a7"
+        },
+        "0.88": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2026-10-15",
+          "docs": 225,
+          "chunks": 1729,
+          "chars": 1425391,
+          "chunks_sha256": "5da94d00fe2bca4d41bae1466ebf534a4caa9ea675a1d44ca5e43ecc24282f7d"
+        },
+        "0.89": {
+          "git_sha": "bb3368ee16c4179835cd9863cbb7239b48ed1848",
+          "release_date": "2026-12-09",
+          "docs": 225,
+          "chunks": 1735,
+          "chars": 1428701,
+          "chunks_sha256": "ee6bed5bf650f28dfec738cd8ee493354c1c7911222055a8d9e7cdcf4bd666b9"
+        }
+      }
+    },
+    "rnfb": {
+      "license": "Apache-2.0",
+      "repo": "https://github.com/invertase/react-native-firebase",
+      "versions": {
+        "21": {
+          "git_sha": "7c7beaab9cf8a619927a33ef7a15b8000e2874c2",
+          "tag": "v21.14.0",
+          "release_date": "2024-09-26",
+          "docs": 87,
+          "chunks": 515,
+          "chars": 411960,
+          "chunks_sha256": "0a5a4c9564a525e734dd53a9ea89fca7715903bbcc136df3bfa999953ded389d"
+        },
+        "22": {
+          "git_sha": "7eaaf185aab15c7e4fc3c218af9be609fe7e0030",
+          "tag": "v22.4.0",
+          "release_date": "2025-04-25",
+          "docs": 87,
+          "chunks": 517,
+          "chars": 414359,
+          "chunks_sha256": "856f4ea1caed1c18d8d5dac18c757429e135ad9f3b7e099258f057c6337a644f"
+        },
+        "23": {
+          "git_sha": "d17b898bee0be82259fc1b88f46106a927bf81aa",
+          "tag": "v23.8.8",
+          "release_date": "2025-08-07",
+          "docs": 86,
+          "chunks": 508,
+          "chars": 407338,
+          "chunks_sha256": "5aa5a02375edd361f2341d517999fb0fad68990edd7f8279081e8aeefc4fda59"
+        },
+        "24": {
+          "git_sha": "ea699f0bbcc98d25eebea4bfbe88cf1e9f2d0107",
+          "tag": "v24.1.1",
+          "release_date": "2026-04-01",
+          "docs": 88,
+          "chunks": 512,
+          "chars": 410881,
+          "chunks_sha256": "e6501eb304aa4056dbf643c6d584cd12458c0e31ba86b27a62f0fda9a7d592d5"
+        },
+        "25": {
+          "git_sha": "e0a565d8a73a9b103d140ffacfb8876b30d8bdc5",
+          "tag": "v25.1.0",
+          "release_date": "2026-06-23",
+          "docs": 92,
+          "chunks": 600,
+          "chars": 498905,
+          "chunks_sha256": "7c703d07159e4f4717a8c860358b444cd7008756f069b30919215020737f8fe5"
+        },
+        "26": {
+          "git_sha": "8d24081586657530e6e0316afcc26989bff0f1d3",
+          "tag": "v26.4.2",
+          "release_date": "2026-07-29",
+          "docs": 101,
+          "chunks": 743,
+          "chars": 610249,
+          "chunks_sha256": "dd97115ab4f0547d1014d15a6e172682f1c76756a921217b33ba747fba9664b0"
+        },
+        "27": {
+          "git_sha": "dbf81872ab833d954ebce7d38b04c84bfd608393",
+          "tag": "v27.2.0",
+          "release_date": "2026-10-19",
+          "docs": 74,
+          "chunks": 1012,
+          "chars": 964489,
+          "chunks_sha256": "b93f0464549c94061f5a8b90ab9c3f6b8d492d93274443fd8b445befa661b463"
+        }
+      }
+    },
+    "firebase-ref": {
+      "license": "Apache-2.0",
+      "repo": "https://github.com/firebase/firebase-js-sdk",
+      "versions": {
+        "9": {
+          "git_sha": "74c3bfbfb64ae62f895e0e5c831b5584f70f6292",
+          "tag": "firebase@9.23.0",
+          "release_date": "2021-08-25",
+          "docs": 215,
+          "chunks": 1409,
+          "chars": 794524,
+          "chunks_sha256": "80aaf59e2025b68bb061c941f920484891148cb6fd4beeef6b025835ab6584c3"
+        },
+        "10": {
+          "git_sha": "4271d244adcb630399826194ef5201566e9356ab",
+          "tag": "firebase@10.14.1",
+          "release_date": "2023-07-07",
+          "docs": 273,
+          "chunks": 1419,
+          "chars": 939018,
+          "chunks_sha256": "076a8a5f5442487444945fa4c2a18f8e81aba591e2fe30c79069d7397030e64c"
+        },
+        "11": {
+          "git_sha": "3c759f0c0c5e5e164a51d8b9c89655d54047bed0",
+          "tag": "firebase@11.10.0",
+          "release_date": "2024-10-21",
+          "docs": 304,
+          "chunks": 1574,
+          "chars": 1040738,
+          "chunks_sha256": "4adc60f9f71f4f161d9d4b876e1fc4a78007e684814e5ba19055bf96452822f0"
+        },
+        "12": {
+          "git_sha": "9045b759b70e9d19b8cf007d69d988893d845a1e",
+          "tag": "firebase@12.19.0",
+          "release_date": "2025-07-17",
+          "docs": 392,
+          "chunks": 3261,
+          "chars": 2260843,
+          "chunks_sha256": "38c8197a68b39667fb5032ef7cdf542331ae8d8d0a323513e7ad661c9dd05b81"
+        },
+        "13": {
+          "git_sha": "18e946587adb39862e0b22ed4b75da3d214797e7",
+          "tag": "firebase@13.5.0",
+          "release_date": "2026-10-07",
+          "docs": 440,
+          "chunks": 3521,
+          "chars": 2427395,
+          "chunks_sha256": "ebdb287efd27ae49d7c3a08e39beb9e0117df58c98bc2685f28c37fdc30471f6"
+        }
+      }
+    },
+    "firebase-guides": {
+      "license": "CC-BY-4.0",
+      "code_license": "Apache-2.0",
+      "repo": "https://firebase.google.com/docs",
+      "versions": {
+        "8": {
+          "git_sha": null,
+          "release_date": "2020-10-26",
+          "docs": 140,
+          "chunks": 647,
+          "chars": 514476,
+          "chunks_sha256": "331da3a2d02ee73d6d2acff3487f4c276ffd9c2e4b0ab0e93edbedff694c8cd5"
+        },
+        "current": {
+          "git_sha": null,
+          "release_date": null,
+          "docs": 227,
+          "chunks": 2471,
+          "chars": 2143236,
+          "chunks_sha256": "87f6e45c9d14212da970c44062207678fba7e6b3e9db247a73de9e5f3eed0144"
+        }
+      }
+    }
+  },
+  "totals": {
+    "docs": 6822,
+    "chunks": 61780,
+    "unique_chunk_texts": 20289,
+    "chars": 49167604,
+    "chunks_jsonl_sha256": "b60968cdb367415c9a09bfe70594dac9603f309980474477e17527722e1ba85a"
+  },
+  "warnings": [
+    "firebase-guides@8 reference/js/v8/globals.md: no chunks (51 chars after cleaning)"
+  ]
+}
