@@ -103,11 +103,53 @@ VOYAGE_API_KEY=... node corpus/embed.mjs  # corpus/out/emb/voyage-4-lite/
 VOYAGE_API_KEY=... node corpus/search.mjs "get md5 of a file" --source expo --version 58
 ```
 
+## Change dataset
+
+Questions are built from API changes, and the changes come from two sources that are checked against each other: the changelogs, and the typings themselves.
+
+**Changelogs → candidates.** Every bullet of the React Native, Expo (every package), React Native Firebase and Firebase JS changelogs, pinned to the corpus freeze, with the date of the upstream commit or PR behind it. A rule funnel keeps what reads as a change to the JS/TS API:
+
+| Step | RN | Expo | RNFB | Firebase | Total |
+|---|---:|---:|---:|---:|---:|
+| All changelog bullets | 1,969 | 15,390 | 1,096 | 928 | 19,383 |
+| In the corpus version window | 1,969 | 4,885 | 640 | 622 | 8,116 |
+| API-change signal (removed, deprecated, renamed, breaking …) | 519 | 1,221 | 128 | 92 | 1,960 |
+| JS/TS surface (platform-tagged bullets only if they name a typed export) | 172 | 774 | 75 | 92 | 1,113 |
+| Not tooling noise, not a plain bug fix | 166 | 453 | 72 | 74 | 765 |
+| Released after 2026-07-01 (pool) | 82 | 164 | 16 | 16 | 278 |
+
+**Pool → records, by hand.** Each of the 278 pool bullets is either used by a record or dropped with a reason ([`changes/pool_decisions.mjs`](changes/pool_decisions.mjs); the build fails on an unaccounted bullet): 122 used, 63 tooling or internal, 50 bug fixes or minor behaviour, 16 native only, 19 niche internals, 5 additions, 2 umbrella bullets split into per-API records, 1 prop that was never typed. RNFB v26/v27 migration-guide tables are a source too.
+
+**Typings → second source.** [`changes/apidiff.mjs`](changes/apidiff.mjs) diffs the public exports (and members of exported classes and interfaces) between consecutive versions. Every removal or new `@deprecated` that no record covers is read by hand. It found changes the changelogs do not mention at all: `createBottomTabNavigator` gone from `expo-router/tabs` in SDK 58, `GoogleMaps.enableWidget` and `GroundingMetadata.retrievalQueries` removed in Firebase 13 (the 13.0 "removed deprecated APIs" entry lists only `VertexAIBackend`), and RNFB 27 deprecating `getToken`/`onTokenRefresh`/`deleteToken` where the changelog says only "add FID register and onRegistered".
+
+**Every record is probed.** [`changes/probe.mjs`](changes/probe.mjs) compiles the old and the new snippet in type-only sandboxes before and after the change (RN 0.86 legacy and strict API, 0.87–0.89; Expo 57/58; Firebase 12.16–13.4; RNFB 25–27) and records what the types say: removed, signature break, deprecated, or silent.
+
+Result, [`changes/out/changes_v0.jsonl`](changes/out/changes_v0.jsonl):
+
+- **115 records** (RN 28, Expo 48, Firebase 12, RNFB 27), 90 distinct patterns. 82 are code (an answer can be compiled), 33 are facts (config, CLI, runtime behaviour).
+- **Split by the upstream commit date:** 100 held out (change after 2026-07-01), 15 gray (committed before, released after). The 13 RNFB "namespaced API removed" records share one pattern and count as one when diversity matters.
+- **Types vs changelog:** removed 47, signature break 13, deprecated 10, silent 11. Five disagree with the changelog (the types do not show a change the changelog claims): RN `experimental_backgroundImage/Size`, expo-observe `AppMetrics`, `expo-router/unstable-native-tabs`, Firebase `GoogleMaps.enableWidget`. Those need a runtime rule in the grader.
+- **Answerable from the docs** (the new API or the change appears in the docs of that version): 94 of 115. The other 21 are kept and flagged; a question on them tests the model, not the retriever.
+
+Things the probe turned up: the RNFB v26 migration guide tells you to call `getAppCheck()`, which `@react-native-firebase/app-check` 26 and 27 do not export. RN 0.87 removed `InteractionManager` and says to use `requestIdleCallback`, which RN's typings declare only from 0.88. The RN changelog drops the `@` of scoped packages ("migrate to react-native/jest-preset").
+
+Record: `id, family, pkg, entry, kind (removed | renamed | signature | deprecated | behavior), old, new, deprecated_in, removed_in, new_in, track (code | fact), pattern, src, change_date, release_date, split, evidence[], types_check, grader_signal, docs, snippets`.
+
+```bash
+bash changes/fetch.sh            # pinned changelogs, migration guides, npm publish times (needs corpus/raw/_git)
+node changes/extract.mjs         # every bullet → changes/out/items.jsonl, with commit/PR dates
+bash changes/probe-setup.sh      # type-only sandboxes in changes/raw/probe (~2.6 GB)
+node changes/apidiff.mjs         # typings diff → apidiff.json, surface_names.json (used by the funnel)
+node changes/candidates.mjs      # funnel → pool.jsonl, funnel.json
+node changes/probe.mjs           # compile every record's snippets → probe.json
+node changes/build.mjs           # → changes_v0.jsonl, summary.json
+```
+
 ## Roadmap
 
 - [x] Grader prototype with version history and runtime-deprecation rules
 - [x] Versioned docs corpus (Expo SDK 52–58, RN 0.77–0.89, RNFB v21–v27, Firebase JS 8–13) with per-chunk version metadata
-- [ ] API-change records extracted from changelogs and migration guides; only changes after 2026-07-01 (held out from model training data)
+- [x] API-change records from changelogs, migration guides and a typings diff: 115 records, 100 held out (changes after 2026-07-01)
 - [ ] 80 questions (v0), grader ≥ 95% on a fresh held-out snippet set
 - [ ] Harness: 4 models × {no RAG, RAG, version-filtered RAG} × 3 samples
 - [ ] Results, dataset release, preprint

@@ -3,3 +3,8 @@ sandboxes/
 .DS_Store
 corpus/raw/
 corpus/out/
+changes/raw/
+changes/out/items.jsonl
+changes/out/pool.jsonl
+changes/out/apidiff.json
+changes/out/surface_names.json

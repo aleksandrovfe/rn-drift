@@ -1,0 +1,65 @@
+{
+ "pool": 278,
+ "used_bullets": 122,
+ "dropped": {
+  "native/C++/renderer — no JS/TS surface": 16,
+  "tooling, internal or dependency change — nothing an app developer writes": 63,
+  "umbrella bullet, split into per-API records": 2,
+  "bug fix or minor behavior, no API to ask about": 50,
+  "addition, not a change to an existing API": 5,
+  "niche internals (custom-router authoring, react-navigation fork internals, deep-import-only types)": 19,
+  "prop never in the public typings (checked): expo-router Stack.Screen navigationKey": 1
+ },
+ "records": 115,
+ "distinct_patterns": 90,
+ "by_family": {
+  "rn": 28,
+  "expo": 48,
+  "firebase": 12,
+  "rnfb": 27
+ },
+ "by_track": {
+  "code": 82,
+  "fact": 33
+ },
+ "by_split": {
+  "gray": 15,
+  "held_out": 100
+ },
+ "by_split_track": {
+  "gray/code": 12,
+  "held_out/code": 70,
+  "held_out/fact": 30,
+  "gray/fact": 3
+ },
+ "code_held_out_patterns": 45,
+ "types_verdict": {
+  "removed-in-types": 47,
+  "signature-break": 13,
+  "unchanged-in-types": 11,
+  "deprecated-in-types": 10,
+  "new-api-added": 1,
+  "file-removed": 2
+ },
+ "grader_signal": {
+  "types:error": 60,
+  "rule-needed": 11,
+  "types:deprecated": 10,
+  "types:new-only": 1,
+  "file": 2,
+  "none": 31
+ },
+ "docs": {
+  "new-api-documented": 43,
+  "absent": 19,
+  "change-documented": 51,
+  "old-api-only": 2
+ },
+ "disagreements": [
+  "rn-backgroundimage-prefix: unchanged-in-types",
+  "rn-backgroundsize-prefix: unchanged-in-types",
+  "ex-observe-appmetrics-deprecated: unchanged-in-types",
+  "ex-router-native-tabs-entry: unchanged-in-types",
+  "fb-ai-googlemaps-enablewidget-removed: unchanged-in-types"
+ ]
+}

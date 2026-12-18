@@ -1,0 +1,1818 @@
+{
+ "rn-interactionmanager-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "The signature '(task?: (() => any) | SimpleTask | PromiseTask | undefined): { then: (onfulfilled?: (() => any) | undefined, onrejected?: (() => any) | undefined) => Promise<any>; done: (...args: any[]) => any; cancel: () => void; }' of 'InteractionManager.runAfterInteractions' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"react-native\"' has no exported member 'InteractionManager'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-modal-animated-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'animated' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type '{ animated: true; visible: true; }' is not assignable to type 'IntrinsicAttributes & Omit<Readonly<{ ref?: Ref<ReactNativeElement> | u"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-nativemethods-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"react-native\"' has no exported member 'NativeMethods'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-usecolorscheme-null": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2367: This comparison appears to be unintentional because the types 'ColorSchemeName | null' and '\"unspecified\"' have no overlap."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-setcolorscheme-unspecified": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2345: Argument of type '\"auto\"' is not assignable to parameter of type 'ColorSchemeName'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "rn-backgroundimage-prefix": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2769: No overload matches this call.   Overload 1 of 2, '(props: ViewProps): View', gave the following error.     Object literal may only specify "
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": true,
+  "agrees": false
+ },
+ "rn-backgroundsize-prefix": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2353: Object literal may only specify known properties, and 'backgroundSize' does not exist in type 'Readonly<Partial<Readonly<Omit<Readonly<Omit<"
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": true,
+  "agrees": false
+ },
+ "rn-imagebackground-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'ImageBackground' is deprecated."
+   ]
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-statusbar-android-props-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'setBackgroundColor' does not exist on type 'typeof StatusBar'.",
+    "TS2769: No overload matches this call.   Overload 1 of 2, '(props: Readonly<Omit<Readonly<{ showHideTransition?: \"fade\" | \"slide\" | \"none\" | undefin"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-keyboardshouldpersisttaps-boolean": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type 'true' is not assignable to type '\"always\" | \"never\" | \"handled\" | undefined'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-touchable-export-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"react-native\"' has no exported member 'Touchable'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-nativedialogmanagerandroid-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"react-native\"' has no exported member 'NativeDialogManagerAndroid'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-utfsequence-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "rn-initializecore-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-assets-registry-package": {
+  "new_pre": {
+   "errors": [
+    "TS2305: Module '\"react-native\"' has no exported member 'AssetRegistry'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "new-api-added",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "rn-libraries-assetregistry-removed": {
+  "old_pre": {
+   "errors": [
+    "TS7016: Could not find a declaration file for module 'react-native/Libraries/Image/AssetRegistry'. '/Users/alexandr/WebstormProjects/rn-drift/change"
+   ],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2307: Cannot find module 'react-native/Libraries/Image/AssetRegistry' or its corresponding type declarations."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2305: Module '\"react-native\"' has no exported member 'AssetRegistry'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "rn-strict-typescript-default": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-textinput-bluronsubmit-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'blurOnSubmit' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type '{ blurOnSubmit: boolean; }' is not assignable to type 'IntrinsicAttributes & Omit<TextInputProps, \"ref\"> & { ref?: Ref<_TextInputInsta"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rn-hastvpreferredfocus-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'hasTVPreferredFocus' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type '{ hasTVPreferredFocus: true; }' is not assignable to type 'IntrinsicAttributes & Omit<ViewProps, \"ref\"> & { ref?: Ref<ReactNativeEleme"
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "rn-unstable-batchedupdates-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'unstable_batchedUpdates' is deprecated.",
+    "The signature '(fn: (bookkeeping: 1) => void, bookkeeping: 1): void' of 'unstable_batchedUpdates' is deprecated."
+   ]
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "rn-unstable-getscrollparent-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"react-native\"' has no exported member 'unstable_getScrollParent'."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "rn-jest-preset-subpath-removed": {
+  "file_pre": true,
+  "file_post": false,
+  "verdict": "file-removed",
+  "agrees": true
+ },
+ "rn-rn-get-polyfills-removed": {
+  "file_pre": true,
+  "file_post": false,
+  "verdict": "file-removed",
+  "agrees": true
+ },
+ "rn-drawerlayoutandroid-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "rn-inputaccessoryview-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'$$InputAccessoryView' is deprecated.",
+    "'InputAccessoryView' is deprecated."
+   ]
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-file-md5-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'md5' is deprecated.",
+    "'md5' is deprecated (prop)"
+   ]
+  },
+  "new_pre": {
+   "errors": [
+    "TS2339: Property 'digest' does not exist on type 'File'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "ex-file-write-async": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type 'Promise<void>' is not assignable to type 'void'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2339: Property 'writeSync' does not exist on type 'File'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "ex-filehandle-readbytes-async": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2740: Type 'Promise<Uint8Array<ArrayBuffer>>' is missing the following properties from type 'Uint8Array<ArrayBufferLike>': BYTES_PER_ELEMENT, buff"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2551: Property 'readBytesSync' does not exist on type 'FileHandle'. Did you mean 'readBytes'?"
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "ex-sqlite-libsql-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2353: Object literal may only specify known properties, and 'libSQLOptions' does not exist in type 'SQLiteOpenOptions'.",
+    "TS2339: Property 'syncLibSQL' does not exist on type 'SQLiteDatabase'."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-calendar-null-params": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2345: Argument of type 'null' is not assignable to parameter of type 'CalendarDialogOpenParamsNext | undefined'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-observe-appmetrics-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": false,
+  "agrees": false
+ },
+ "ex-router-native-tabs-entry": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2307: Cannot find module 'expo-router/native-tabs' or its corresponding type declarations."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": true,
+  "agrees": false
+ },
+ "ex-router-integrate-stable": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'unstable_integrateWithRouter' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'unstable_integrateWithRouter' is deprecated."
+   ]
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-withlayoutcontext-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'withLayoutContext' is deprecated."
+   ]
+  },
+  "new_pre": {
+   "errors": [
+    "TS2305: Module '\"expo-router\"' has no exported member 'integrateWithRouter'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "ex-router-settings-initialroutename-anchor": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-navigator-initialroutename-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type '{ initialRouteName: string; }' is not assignable to type 'IntrinsicAttributes & Omit<Omit<StandardUseNavigationBuilderOptions<StackNav"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-screen-initialparams-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type '{ name: string; initialParams: { id: string; }; }' is not assignable to type 'IntrinsicAttributes & StackScreenProps'.   Property 'ini"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-screen-redirect-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2322: Type '{ name: string; redirect: true; }' is not assignable to type 'IntrinsicAttributes & StackScreenProps'.   Property 'redirect' does not "
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-js-stack-createstacknavigator-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2614: Module '\"expo-router/js-stack\"' has no exported member 'createStackNavigator'. Did you mean to use 'import createStackNavigator from \"expo-r"
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-router-rn-link-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"expo-router/react-navigation\"' has no exported member 'Link'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-rn-navigationcontainer-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2724: '\"expo-router/react-navigation\"' has no exported member named 'NavigationContainer'. Did you mean 'NavigationContainerRef'?"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-rn-independent-tree-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"expo-router/react-navigation\"' has no exported member 'NavigationIndependentTree'."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-router-prevent-remove": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2724: '\"expo-router/react-navigation\"' has no exported member named 'usePreventRemoveContext'. Did you mean 'usePreventRemove'?"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2305: Module '\"expo-router\"' has no exported member 'usePreventRemove'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "ex-router-dispatch-sync": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2345: Argument of type '(state: any) => Action' is not assignable to parameter of type 'Readonly<{ type: string; payload?: object | undefined; sou"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2551: Property 'dispatchSync' does not exist on type 'Omit<NavigationProp<RootParamList>, \"getState\"> & { getState(): Readonly<{ key: string; inde"
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "ex-router-resetroot-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'resetRoot' does not exist on type 'NavigationContainerRefWithCurrent<RootParamList>'."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-router-navigatorscreenparams-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"expo-router/react-navigation\"' has no exported member 'NavigatorScreenParams'."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-router-navigatedeprecated-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'navigateDeprecated' is deprecated.",
+    "The signature '(options: never): void' of 'n.navigateDeprecated' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'navigateDeprecated' does not exist on type 'Omit<NavigationProp<RootParamList>, \"getState\"> & { getState(): Readonly<{ key: string"
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-router-static-navigation-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"expo-router/react-navigation\"' has no exported member 'createStaticNavigation'."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "ex-router-drawer-status": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'getDrawerStatusFromState' is deprecated."
+   ]
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "ex-router-navigationevents-replaced": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"expo-router\"' has no exported member 'unstable_navigationEvents'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2305: Module '\"expo-router\"' has no exported member 'unstable_performance'.",
+    "TS2305: Module '\"expo-router\"' has no exported member 'unstable_PerformanceObserver'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "ex-router-tabs-createbottomtabnavigator-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2724: '\"expo-router/tabs\"' has no exported member named 'createBottomTabNavigator'. Did you mean 'createStandardBottomTabNavigator'?"
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "fb-ai-vertexaibackend": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_mid": {
+   "errors": [],
+   "deprecated": [
+    "'VertexAIBackend' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"firebase/ai\"' has no exported member 'VertexAIBackend'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2305: Module '\"firebase/ai\"' has no exported member 'AgentPlatformBackend'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "mid": "deprecated",
+  "verdict": "removed-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "fb-ai-imagen-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'getImagenModel' is deprecated.",
+    "The signature '(ai: AI, modelParams: ImagenModelParams, requestOptions?: RequestOptions | undefined): ImagenModel' of 'getImagenModel' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"firebase/ai\"' has no exported member 'getImagenModel'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "fb-ai-template-request": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2345: Argument of type 'string' is not assignable to parameter of type 'TemplateRequest'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2554: Expected 2-4 arguments, but got 1."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "fb-ai-sampling-params-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'temperature' is deprecated (prop)",
+    "'topK' is deprecated (prop)"
+   ]
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "fb-ai-part-type": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2741: Property 'type' is missing in type '{ text: string; }' but required in type 'TextPart'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "fb-ai-chatsession-interface": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2693: 'ChatSession' only refers to a type, but is being used as a value here."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "fb-ai-live-sendmediachunks-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "The signature '(mediaChunks: GenerativeContentBlob[]): Promise<void>' of 's.sendMediaChunks' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'sendMediaChunks' does not exist on type 'LiveSession'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "fb-ai-totalbillablecharacters-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'totalBillableCharacters' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'totalBillableCharacters' does not exist on type 'CountTokensResponse'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "fb-appcheck-provider-required": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2345: Argument of type '{ isTokenAutoRefreshEnabled: true; }' is not assignable to parameter of type 'AppCheckOptions'.   Property 'provider' is m"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "fb-remoteconfig-templateid-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'templateId' is deprecated (prop)"
+   ]
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "fb-ai-googlemaps-enablewidget-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'enableWidget' is deprecated (prop)"
+   ]
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "unchanged-in-types",
+  "new_is_new": false,
+  "agrees": false
+ },
+ "fb-ai-retrievalqueries-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'retrievalQueries' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'retrievalQueries' does not exist on type 'GroundingMetadata'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-app-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/app/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-auth-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/auth/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-firestore-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/firestore/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-messaging-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/messaging/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-functions-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/functions/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-analytics-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/analytics/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-remote-config-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/remote-config/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-crashlytics-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/crashlytics/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-storage-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/storage/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-database-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/database/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-perf-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/perf/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-namespaced-app-check-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'(forceRefresh?: boolean | undefined): Promise<AppCheckTokenResult>' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/app-check/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2345: Argument of type 'Promise<AppCheck>' is not assignable to parameter of type 'AppCheck'.   Property 'app' is missing in type 'Promise<AppChec"
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": true,
+  "agrees": true
+ },
+ "rnfb-namespaced-installations-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'(): Promise<string>' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS1192: Module '\"@react-native-firebase/installations/dist/typescript/lib/index\"' has no default export."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-sync-logevent": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'then' does not exist on type 'void'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-sync-initializeappcheck": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'then' does not exist on type 'AppCheck'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-sync-initializefirestore": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'then' does not exist on type 'Firestore'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-sync-perf-trace": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2339: Property 'then' does not exist on type 'void'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "signature-break",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-ai-vertexaibackend": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'VertexAIBackend' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"@react-native-firebase/ai\"' has no exported member 'VertexAIBackend'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-ai-imagen-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'getImagenModel' is deprecated.",
+    "The signature '(ai: AI, modelParams: ImagenModelParams, requestOptions?: RequestOptions | undefined): ImagenModel' of 'getImagenModel' is deprecated.",
+    "'model' is deprecated (prop)"
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"@react-native-firebase/ai\"' has no exported member 'getImagenModel'."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "rnfb-ml-package-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2307: Cannot find module '@react-native-firebase/ml' or its corresponding type declarations."
+   ],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": null,
+  "agrees": true
+ },
+ "rnfb-messaging-gettoken-deprecated": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [],
+   "deprecated": [
+    "'getToken' is deprecated.",
+    "The signature '(messaging: Messaging, options?: (GetTokenOptions & NativeTokenOptions) | undefined): Promise<string>' of 'getToken' is deprecated."
+   ]
+  },
+  "new_pre": {
+   "errors": [
+    "TS2305: Module '\"@react-native-firebase/messaging\"' has no exported member 'register'.",
+    "TS2305: Module '\"@react-native-firebase/messaging\"' has no exported member 'onRegistered'."
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "deprecated-in-types",
+  "new_is_new": true,
+  "agrees": true
+ }
+}

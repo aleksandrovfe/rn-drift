@@ -1,0 +1,74 @@
+[
+ {
+  "step": "all changelog bullets",
+  "total": 19383,
+  "rn": 1969,
+  "expo": 15390,
+  "rnfb": 1096,
+  "firebase": 928
+ },
+ {
+  "step": "in corpus version window",
+  "total": 8116,
+  "rn": 1969,
+  "expo": 4885,
+  "rnfb": 640,
+  "firebase": 622
+ },
+ {
+  "step": "released by freeze 2026-12-09",
+  "total": 8116,
+  "rn": 1969,
+  "expo": 4885,
+  "rnfb": 640,
+  "firebase": 622
+ },
+ {
+  "step": "API-change signal",
+  "total": 1960,
+  "rn": 519,
+  "expo": 1221,
+  "rnfb": 128,
+  "firebase": 92
+ },
+ {
+  "step": "JS/TS surface (not native/build)",
+  "total": 1113,
+  "rn": 172,
+  "expo": 774,
+  "rnfb": 75,
+  "firebase": 92
+ },
+ {
+  "step": "not tooling noise",
+  "total": 834,
+  "rn": 168,
+  "expo": 511,
+  "rnfb": 73,
+  "firebase": 82
+ },
+ {
+  "step": "not a plain bug fix",
+  "total": 765,
+  "rn": 166,
+  "expo": 453,
+  "rnfb": 72,
+  "firebase": 74
+ },
+ {
+  "step": "released after 2026-07-01 (held_out + gray)",
+  "total": 278,
+  "rn": 82,
+  "expo": 164,
+  "rnfb": 16,
+  "firebase": 16
+ },
+ {
+  "step": "of which held_out (change after 2026-07-01)",
+  "total": 239,
+  "rn": 52,
+  "expo": 155,
+  "rnfb": 16,
+  "firebase": 16
+ }
+]
