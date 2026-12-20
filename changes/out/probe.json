@@ -1043,6 +1043,29 @@
   "new_is_new": null,
   "agrees": true
  },
+ "ex-router-stack-prop-types-unexported": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"expo-router\"' has no exported member 'StackToolbarButtonProps'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
  "fb-ai-vertexaibackend": {
   "old_pre": {
    "errors": [],
@@ -1727,6 +1750,102 @@
   },
   "verdict": "signature-break",
   "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-auth-types-namespace-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": [
+    "'FirebaseAuthTypes' is deprecated."
+   ]
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"@react-native-firebase/auth\"' has no exported member 'FirebaseAuthTypes'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-firestore-types-namespace-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"@react-native-firebase/firestore\"' has no exported member 'FirebaseFirestoreTypes'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-messaging-types-namespace-removed": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2305: Module '\"@react-native-firebase/messaging\"' has no exported member 'FirebaseMessagingTypes'."
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": false,
+  "agrees": true
+ },
+ "rnfb-app-utils-filepath": {
+  "old_pre": {
+   "errors": [],
+   "deprecated": []
+  },
+  "old_post": {
+   "errors": [
+    "TS2724: '\"@react-native-firebase/app\"' has no exported member named 'utils'. Did you mean 'Utils'?"
+   ],
+   "deprecated": []
+  },
+  "new_pre": {
+   "errors": [
+    "TS2614: Module '\"@react-native-firebase/app\"' has no exported member 'FilePath'. Did you mean to use 'import FilePath from \"@react-native-firebase/a"
+   ],
+   "deprecated": []
+  },
+  "new_post": {
+   "errors": [],
+   "deprecated": []
+  },
+  "verdict": "removed-in-types",
+  "new_is_new": true,
   "agrees": true
  },
  "rnfb-ai-vertexaibackend": {

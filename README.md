@@ -120,16 +120,16 @@ Questions are built from API changes, and the changes come from two sources that
 
 **Pool → records, by hand.** Each of the 278 pool bullets is either used by a record or dropped with a reason ([`changes/pool_decisions.mjs`](changes/pool_decisions.mjs); the build fails on an unaccounted bullet): 122 used, 63 tooling or internal, 50 bug fixes or minor behaviour, 16 native only, 19 niche internals, 5 additions, 2 umbrella bullets split into per-API records, 1 prop that was never typed. RNFB v26/v27 migration-guide tables are a source too.
 
-**Typings → second source.** [`changes/apidiff.mjs`](changes/apidiff.mjs) diffs the public exports (and members of exported classes and interfaces) between consecutive versions. Every removal or new `@deprecated` that no record covers is read by hand. It found changes the changelogs do not mention at all: `createBottomTabNavigator` gone from `expo-router/tabs` in SDK 58, `GoogleMaps.enableWidget` and `GroundingMetadata.retrievalQueries` removed in Firebase 13 (the 13.0 "removed deprecated APIs" entry lists only `VertexAIBackend`), and RNFB 27 deprecating `getToken`/`onTokenRefresh`/`deleteToken` where the changelog says only "add FID register and onRegistered".
+**Typings → second source.** [`changes/apidiff.mjs`](changes/apidiff.mjs) diffs the public exports (and members of exported classes and interfaces) between consecutive versions. Every removal or new `@deprecated` that no record covers is read by hand. It found changes the changelogs do not mention at all: `createBottomTabNavigator` gone from `expo-router/tabs` in SDK 58, `GoogleMaps.enableWidget` and `GroundingMetadata.retrievalQueries` removed in Firebase 13 (the 13.0 "removed deprecated APIs" entry lists only `VertexAIBackend`), RNFB 27 deprecating `getToken`/`onTokenRefresh`/`deleteToken` where the changelog says only "add FID register and onRegistered", and expo-router 58 no longer exporting the ~20 Stack composition prop types (`StackToolbarButtonProps`, `StackHeaderProps` …) from any public entry. It also surfaced RNFB v26 removals that the migration guide lists only in its tables: the `FirebaseAuthTypes` / `FirebaseFirestoreTypes` / `FirebaseMessagingTypes` namespaces (only the auth one was `@deprecated` in v25) and `utils` → `FilePath` / `getUtils` (no version has both).
 
 **Every record is probed.** [`changes/probe.mjs`](changes/probe.mjs) compiles the old and the new snippet in type-only sandboxes before and after the change (RN 0.86 legacy and strict API, 0.87–0.89; Expo 57/58; Firebase 12.16–13.4; RNFB 25–27) and records what the types say: removed, signature break, deprecated, or silent.
 
 Result, [`changes/out/changes_v0.jsonl`](changes/out/changes_v0.jsonl):
 
-- **115 records** (RN 28, Expo 48, Firebase 12, RNFB 27), 90 distinct patterns. 82 are code (an answer can be compiled), 33 are facts (config, CLI, runtime behaviour).
-- **Split by the upstream commit date:** 100 held out (change after 2026-07-01), 15 gray (committed before, released after). The 13 RNFB "namespaced API removed" records share one pattern and count as one when diversity matters.
-- **Types vs changelog:** removed 47, signature break 13, deprecated 10, silent 11. Five disagree with the changelog (the types do not show a change the changelog claims): RN `experimental_backgroundImage/Size`, expo-observe `AppMetrics`, `expo-router/unstable-native-tabs`, Firebase `GoogleMaps.enableWidget`. Those need a runtime rule in the grader.
-- **Answerable from the docs** (the new API or the change appears in the docs of that version): 94 of 115. The other 21 are kept and flagged; a question on them tests the model, not the retriever.
+- **120 records** (RN 28, Expo 49, Firebase 12, RNFB 31), 93 distinct patterns. 87 are code (an answer can be compiled), 33 are facts (config, CLI, runtime behaviour).
+- **Split by the upstream commit date:** 105 held out (change after 2026-07-01), 15 gray (committed before, released after). The 13 RNFB "namespaced API removed" records share one pattern, as do the 3 RNFB type-namespace records; each pattern counts as one when diversity matters.
+- **Types vs changelog:** removed 52, signature break 13, deprecated 10, silent 11. Five disagree with the changelog (the types do not show a change the changelog claims): RN `experimental_backgroundImage/Size`, expo-observe `AppMetrics`, `expo-router/unstable-native-tabs`, Firebase `GoogleMaps.enableWidget`. Those need a runtime rule in the grader.
+- **Answerable from the docs** (the new API or the change appears in the docs of that version): 99 of 120. The other 21 are kept and flagged; a question on them tests the model, not the retriever.
 
 Things the probe turned up: the RNFB v26 migration guide tells you to call `getAppCheck()`, which `@react-native-firebase/app-check` 26 and 27 do not export. RN 0.87 removed `InteractionManager` and says to use `requestIdleCallback`, which RN's typings declare only from 0.88. The RN changelog drops the `@` of scoped packages ("migrate to react-native/jest-preset").
 
@@ -149,7 +149,7 @@ node changes/build.mjs           # → changes_v0.jsonl, summary.json
 
 - [x] Grader prototype with version history and runtime-deprecation rules
 - [x] Versioned docs corpus (Expo SDK 52–58, RN 0.77–0.89, RNFB v21–v27, Firebase JS 8–13) with per-chunk version metadata
-- [x] API-change records from changelogs, migration guides and a typings diff: 115 records, 100 held out (changes after 2026-07-01)
+- [x] API-change records from changelogs, migration guides and a typings diff: 120 records, 105 held out (changes after 2026-07-01)
 - [ ] 80 questions (v0), grader ≥ 95% on a fresh held-out snippet set
 - [ ] Harness: 4 models × {no RAG, RAG, version-filtered RAG} × 3 samples
 - [ ] Results, dataset release, preprint

@@ -10,31 +10,31 @@
   "niche internals (custom-router authoring, react-navigation fork internals, deep-import-only types)": 19,
   "prop never in the public typings (checked): expo-router Stack.Screen navigationKey": 1
  },
- "records": 115,
- "distinct_patterns": 90,
+ "records": 120,
+ "distinct_patterns": 93,
  "by_family": {
   "rn": 28,
-  "expo": 48,
+  "expo": 49,
   "firebase": 12,
-  "rnfb": 27
+  "rnfb": 31
  },
  "by_track": {
-  "code": 82,
+  "code": 87,
   "fact": 33
  },
  "by_split": {
   "gray": 15,
-  "held_out": 100
+  "held_out": 105
  },
  "by_split_track": {
   "gray/code": 12,
-  "held_out/code": 70,
+  "held_out/code": 75,
   "held_out/fact": 30,
   "gray/fact": 3
  },
- "code_held_out_patterns": 45,
+ "code_held_out_patterns": 48,
  "types_verdict": {
-  "removed-in-types": 47,
+  "removed-in-types": 52,
   "signature-break": 13,
   "unchanged-in-types": 11,
   "deprecated-in-types": 10,
@@ -42,7 +42,7 @@
   "file-removed": 2
  },
  "grader_signal": {
-  "types:error": 60,
+  "types:error": 65,
   "rule-needed": 11,
   "types:deprecated": 10,
   "types:new-only": 1,
@@ -50,9 +50,9 @@
   "none": 31
  },
  "docs": {
-  "new-api-documented": 43,
+  "new-api-documented": 46,
   "absent": 19,
-  "change-documented": 51,
+  "change-documented": 53,
   "old-api-only": 2
  },
  "disagreements": [
